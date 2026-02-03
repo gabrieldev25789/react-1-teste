@@ -1,0 +1,14 @@
+ul{
+    display: flex;
+    justify-content: space-around;
+    background-color: blue;
+    padding: 1rem;
+}
+
+li{
+    background-color: rgb(71, 71, 73);
+    list-style: none;
+    font-size: 2rem;
+    padding: 0.5rem;
+    color: white;
+}
